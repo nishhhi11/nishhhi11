@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="./Nishi%20Chopda%20Cybersecurity%20Banner.png" alt="Nishi Chopda cybersecurity banner" width="100%">
 
 # Hi, I'm Nishi Chopda ✨
 
