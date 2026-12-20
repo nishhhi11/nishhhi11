@@ -6,8 +6,6 @@
 
 **Computer Science Student · Cybersecurity Learner · Developer**
 
-<img src="./assets/umamusume-smile.gif" alt="Smiling Umamusume character waving" width="210">
-
 <a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=800&color=168BFF&center=true&vCenter=true&width=620&height=45&lines=Exploring+Cybersecurity;Building+Web+Applications;Learning+AI+Security;Code.+Create.+Repeat." alt="Animated learning interests"></a>
 
 <br>
@@ -21,12 +19,16 @@
 
 ## 🌸 About Me
 
+<img align="right" src="./assets/umamusume-smile.gif" alt="Smiling Umamusume character waving" width="260">
+
 I'm a B.Tech Computer Science student curious about how systems work, how vulnerabilities arise, and how to build secure, usable software. I enjoy learning through web projects, networking experiments, and AI security research.
 
 - 🔐 Exploring web security and networking fundamentals
 - 🤖 Learning about prompt injection and LLM security
 - 💻 Building interactive web applications
 - 🧩 Strengthening my data structures and algorithms skills
+
+<br clear="both">
 
 ## 🛠️ Tech Stack
 
