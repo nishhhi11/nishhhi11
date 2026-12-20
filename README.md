@@ -1,7 +1,7 @@
 <div align="center">
 
 
-# Hi, I'm Nishi Chopda 🔴
+# Hi, I'm Nishi Chopda
 
 **Computer Science Student · Cybersecurity Learner · Developer**
 
@@ -16,20 +16,20 @@
 
 ---
 
-## 🔴 About Me
+## <img src="./assets/icons/user-round.svg" width="20" alt=""> About Me
 
 <img align="right" src="./assets/umamusume-smile.gif" alt="Smiling Umamusume character waving" width="240">
 
 I'm a B.Tech Computer Science student curious about how systems work, how vulnerabilities arise, and how to build secure, usable software. I enjoy learning through web projects, networking experiments, and AI security research.
 
-- 🔐 Exploring web security and networking fundamentals
-- 🤖 Learning about prompt injection and LLM security
-- 💻 Building interactive web applications
-- 🧩 Strengthening my data structures and algorithms skills
+- Exploring web security and networking fundamentals
+- Learning about prompt injection and LLM security
+- Building interactive web applications
+- Strengthening my data structures and algorithms skills
 
 <br clear="both">
 
-## 📈 Contributions
+## <img src="./assets/icons/chart-line.svg" width="20" alt=""> Contributions
 
 <div align="center">
 
@@ -37,7 +37,7 @@ I'm a B.Tech Computer Science student curious about how systems work, how vulner
 
 </div>
 
-## 🛠️ Tech Stack
+## <img src="./assets/icons/layers.svg" width="20" alt=""> Tech Stack
 
 ### Languages
 
@@ -63,7 +63,7 @@ I'm a B.Tech Computer Science student curious about how systems work, how vulner
 ![GitHub](https://img.shields.io/badge/GitHub-CC0000?style=flat&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-151515?style=flat&logo=visualstudiocode&logoColor=white)
 
-## 🚀 Featured Projects
+## <img src="./assets/icons/folder-code.svg" width="20" alt=""> Featured Projects
 
 | Project | What I'm exploring |
 | --- | --- |
@@ -75,7 +75,7 @@ I'm a B.Tech Computer Science student curious about how systems work, how vulner
 
 [Explore my repositories →](https://github.com/nishhhi11?tab=repositories)
 
-## 📊 GitHub Stats
+## <img src="./assets/icons/chart-column-increasing.svg" width="20" alt=""> GitHub Stats
 
 <div align="center">
 
@@ -84,7 +84,7 @@ I'm a B.Tech Computer Science student curious about how systems work, how vulner
 
 </div>
 
-## 🔎 Learning Focus
+## <img src="./assets/icons/search.svg" width="20" alt=""> Learning Focus
 
 - Web security fundamentals
 - Networking and packet analysis
@@ -97,6 +97,8 @@ I'm a B.Tech Computer Science student curious about how systems work, how vulner
 
 **Code. Create. Repeat.**
 
-*Always curious. Always learning. 🌷*
+*Always curious. Always learning.*
 
 </div>
+
+<!-- Section icons: Lucide, ISC license. See assets/icons/LICENSE. -->
