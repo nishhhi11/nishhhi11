@@ -67,7 +67,7 @@ I'm a B.Tech Computer Science student curious about how systems work, how vulner
 
 | Project | Description |
 | --- | --- |
-| *[LynxX** | Open-source contributions to Stellar blockchain and wallet integration |
+| **LynxX** | Open-source contributions to Stellar blockchain and wallet integration |
 | **Mantis**| API testing, auditing and automated test execution |
 | **Ploink** | Travel planning, itinerary management and expense tracking |
 | **CodeCrew** | Interactive programming logic and problem-solving game |
