@@ -65,13 +65,13 @@ I'm a B.Tech Computer Science student curious about how systems work, how vulner
 
 ## <img src="./assets/icons/folder-code.svg" width="20" alt=""> Featured Projects
 
-| Project | What I'm exploring |
+| Project | Description |
 | --- | --- |
-| **Aura-Styler** | Styling-focused web experiences and interactive user interfaces |
-| **AI Personality Insights** | An interactive quiz that explores insights from user responses |
-| **Breaking the AI** · In progress | Prompt injection, LLM security testing, and defensive techniques |
-| **CodeCrew** | A logic-based puzzle game |
-| **GALAGA** | A browser arcade game inspired by classic space shooters |
+| *[LynxX** | Open-source contributions to Stellar blockchain and wallet integration |
+| **Mantis**| API testing, auditing and automated test execution |
+| **Ploink** | Travel planning, itinerary management and expense tracking |
+| **CodeCrew** | Interactive programming logic and problem-solving game |
+| **MidiCanvas** | Browser-based MIDI parser and interactive piano roll editor |
 
 [Explore my repositories →](https://github.com/nishhhi11?tab=repositories)
 
